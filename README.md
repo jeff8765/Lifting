@@ -230,8 +230,8 @@ authoritative. Header order varies between engines.
 | `parallel_sn_1_17.tar.xz` | 1–17 | | repo root |
 | `parallel_sn_18.tar.xz` | 18 | 5,808,293 | repo root |
 | `parallel_sn_19.tar.xz` | 19 | 9,470,582 | repo root |
-| `parallel_sn_20.tar.xz` | 20 | 88,249,363 | [release `s20-results`](https://github.com/jeff87654/Lifting/releases/tag/s20-results) |
-| `parallel_sn_21.tar.xz` | 21 | 140,399,143 | [release `s21-results`](https://github.com/jeff87654/Lifting/releases/tag/s21-results) |
+| `parallel_sn_20.tar.xz` | 20 | 88,249,363 | [release `s20-results`](https://github.com/jeff8765/Lifting/releases/tag/s20-results) |
+| `parallel_sn_21.tar.xz` | 21 | 140,399,143 | [release `s21-results`](https://github.com/jeff8765/Lifting/releases/tag/s21-results) |
 | `combo_class_counts_s2_s23.csv.gz` | 2–23 | per combo | repo root |
 
 Everything above is also archived permanently on Zenodo,
